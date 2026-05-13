@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Content Dashboard 2026</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header">
+    <div class="header-left">
+      <span class="logo">⬡ Content Dashboard</span>
+      <span class="header-year">2026</span>
+    </div>
+    <div class="header-center">
+      <div class="progress-bar-wrap">
+        <div class="progress-bar-fill" id="progressFill"></div>
+      </div>
+      <span class="progress-label" id="progressLabel">0/6</span>
+    </div>
+    <div class="header-right">
+      <span class="header-date" id="headerDate"></span>
+      <button class="btn-reset" id="btnReset" title="Nouvelle production">↺ Reset</button>
+    </div>
+  </header>
+
+  <div class="reset-info" id="resetInfo"></div>
+
+  <!-- ===== LAYOUT ===== -->
+  <div class="layout">
+
+    <!-- SIDEBAR (desktop) -->
+    <aside class="sidebar" id="sidebar">
+      <p class="sidebar-title">Étapes</p>
+      <nav class="sidebar-nav" id="sidebarNav"></nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main" id="main">
+      <div class="card" id="stepCard"></div>
+
+      <div class="nav-arrows">
+        <button class="btn-arrow" id="btnPrev">← Précédent</button>
+        <button class="btn-arrow btn-arrow--next" id="btnNext">Suivant →</button>
+      </div>
+    </main>
+
+  </div>
+
+  <!-- BOTTOM TABS (mobile) -->
+  <nav class="bottom-tabs" id="bottomTabs"></nav>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
