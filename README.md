@@ -1,4 +1,5 @@
 # ⬡ Content Dashboard 2026
+view : https://fianantsoa.github.io/audience-magnet/
 
 > Tableau de bord de production pour créateurs de contenu — sans framework, sans dépendance, 100% local.
 
